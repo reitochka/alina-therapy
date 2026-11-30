@@ -195,3 +195,5 @@ a:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .cursor { animation: none; }
 }
+
+.nw { white-space: nowrap; }
