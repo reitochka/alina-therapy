@@ -187,7 +187,8 @@ a:focus-visible {
 @media (max-width: 680px) {
   .page { padding: 48px 20px 36px; }
   .hero { grid-template-columns: 1fr; gap: 36px; }
-  .photo { max-width: 240px; }
+  .photo { max-width: none; }
+  .photo-img { aspect-ratio: 4 / 3; }
   .block { grid-template-columns: 1fr; gap: 10px; margin-top: 32px; padding-top: 26px; }
 }
 
